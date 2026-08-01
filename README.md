@@ -4,7 +4,7 @@
 
 ![Windows](https://img.shields.io/badge/Windows%2010-0078D6?logo=windows&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell%205.1+-5391FE?logo=powershell&logoColor=white)
-![Zero Dependency](https://img.shields.io/badge/零依赖-✓-brightgreen)
+![Zero Dependency](https://img.shields.io/badge/Zero%20Dependency-Yes-brightgreen)
 ![DeepSeek](https://img.shields.io/badge/DeepSeek%20API-v2-4D6BFE)
 ![License](https://img.shields.io/badge/License-MIT-green)
 

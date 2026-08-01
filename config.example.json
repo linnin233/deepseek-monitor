@@ -1,0 +1,6 @@
+{
+  "api_key": "sk-在此填入你的APIKey",
+  "api_base": "https://api.deepseek.com",
+  "poll_interval_seconds": 60,
+  "low_balance_threshold": 10.0
+}
